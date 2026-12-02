@@ -37,7 +37,7 @@ export const TEMPLATES: WorkoutTemplate[] = [
           { reps: 8, weight: 100 },
         ],
       },
-      { name: "Close-Grip Lat Pulldown", sets: 4, reps: "10", weight: "61", note: "superset with machine chest press" },
+      { name: "Close-Grip Lat Pulldown", sets: 4, reps: "10", weight: "61" },
       { name: "Dumbbell Shoulder Press", sets: 3, reps: "12" },
       {
         name: "Chest-Supported T-Bar Row",
