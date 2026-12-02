@@ -21,52 +21,24 @@ export type WorkoutTemplate = {
 
 export const TEMPLATES: WorkoutTemplate[] = [
   {
-    id: "pusha",
+    id: "day1",
     day: "Monday",
-    name: "Push A — Chest + Quads",
-    focus: "Chest + quads",
+    name: "Day 1 — Push + Pull",
+    focus: "Heavy push + vertical pull",
     exercises: [
-      { name: "Hack Squat", sets: 4, reps: "12", weight: "50", note: "no belt" },
       {
         name: "Machine Chest Press",
-        sets: 5,
+        sets: 4,
         reps: "8-10",
         setDetails: [
           { reps: 10, weight: 85 },
           { reps: 8, weight: 100 },
           { reps: 8, weight: 100 },
           { reps: 8, weight: 100 },
-          { reps: 8, weight: 100 },
         ],
       },
-      { name: "Cable Lateral Raise", sets: 5, reps: "12", weight: "12.5", note: "superset with machine chest press" },
-      { name: "Single-Arm Cross-Body Triceps Pushdown", sets: 4, reps: "10", weight: "61" },
-      { name: "Rope Triceps Pushdown", sets: 4, reps: "" },
-      { name: "Dumbbell Shoulder Press", sets: 4, reps: "12" },
-      { name: "Leg Extension", sets: 5, reps: "12", weight: "85" },
-      { name: "Machine Chest Fly", sets: 5, reps: "" },
-    ],
-  },
-  {
-    id: "pulla",
-    day: "Wednesday",
-    name: "Pull A — Heavy RDL + Vertical Pull",
-    focus: "Heavy RDL + vertical pull",
-    exercises: [
-      {
-        name: "RDL",
-        sets: 3,
-        reps: "8-10",
-        setDetails: [
-          { reps: 10, weight: 80 },
-          { reps: 10, weight: 80 },
-          { reps: 8, weight: 90 },
-        ],
-        note: "max, no belt",
-      },
-      { name: "Close-Grip Lat Pulldown", sets: 4, reps: "10", weight: "61" },
-      { name: "Single-Arm Rope Pullover", sets: 4, reps: "" },
-      { name: "Seated Leg Curl", sets: 5, reps: "12", weight: "7", note: "7" },
+      { name: "Close-Grip Lat Pulldown", sets: 4, reps: "10", weight: "61", note: "superset with machine chest press" },
+      { name: "Dumbbell Shoulder Press", sets: 3, reps: "12" },
       {
         name: "Chest-Supported T-Bar Row",
         sets: 4,
@@ -78,44 +50,43 @@ export const TEMPLATES: WorkoutTemplate[] = [
           { reps: 6, weight: 145 },
         ],
       },
-      { name: "Cable Biceps Curl", sets: 4, reps: "10", weight: "5" },
-      { name: "Single-Arm Cable / Dumbbell Row", sets: 4, reps: "10", weight: "43" },
-      { name: "Bayesian Curl", sets: 4, reps: "" },
+      { name: "Cable Lateral Raise", sets: 4, reps: "12", weight: "12.5" },
+      { name: "Single-Arm Cross-Body Triceps Pushdown", sets: 3, reps: "10", weight: "61" },
+      { name: "Cable Biceps Curl", sets: 3, reps: "10", weight: "5" },
     ],
   },
   {
-    id: "pushb2",
-    day: "Friday",
-    name: "Push B — Shoulders + Quads",
-    focus: "Shoulders + quads",
+    id: "day2",
+    day: "Wednesday",
+    name: "Day 2 — Legs + Push",
+    focus: "Quads + push",
     exercises: [
       { name: "Hack Squat", sets: 4, reps: "12", weight: "60" },
-      { name: "Machine Press", sets: 5, reps: "10", weight: "60" },
-      { name: "Cable Lateral Raise", sets: 5, reps: "12", weight: "12.5" },
-      { name: "Pec Deck / Cable Fly", sets: 5, reps: "10", weight: "65" },
+      { name: "Leg Extension", sets: 4, reps: "12", weight: "85" },
+      { name: "Machine Press", sets: 4, reps: "10", weight: "60" },
+      { name: "Pec Deck / Cable Fly", sets: 4, reps: "10", weight: "65" },
+      { name: "Cable Lateral Raise", sets: 3, reps: "12", weight: "12.5" },
       { name: "Cable Overhead Triceps Extension", sets: 4, reps: "10", weight: "43" },
-      { name: "Single-Arm Triceps Pushdown", sets: 4, reps: "" },
-      { name: "Leg Extension", sets: 5, reps: "12", weight: "85" },
-      { name: "Dumbbell Shoulder Press", sets: 4, reps: "12" },
     ],
   },
   {
-    id: "pullb",
-    day: "Sunday",
-    name: "Pull B — Light RDL + Horizontal Pull",
-    focus: "Light RDL + horizontal pull",
+    id: "day3",
+    day: "Friday",
+    name: "Day 3 — Pull + Legs",
+    focus: "Horizontal pull + hamstrings",
     exercises: [
       {
         name: "RDL",
-        sets: 3,
+        sets: 4,
         reps: "8-10",
         setDetails: [
           { reps: 10, weight: 80 },
           { reps: 10, weight: 80 },
           { reps: 8, weight: 90 },
+          { reps: 8, weight: 90 },
         ],
       },
-      { name: "Close-Grip Lat Pulldown", sets: 4, reps: "" },
+      { name: "T-Bar Row / Chest-Supported Row", sets: 4, reps: "8", weight: "130" },
       { name: "Single-Arm Rope Pullover", sets: 4, reps: "12", weight: "61" },
       {
         name: "Seated Leg Curl",
@@ -129,11 +100,10 @@ export const TEMPLATES: WorkoutTemplate[] = [
           { reps: 12, weight: 7 },
         ],
       },
-      { name: "T-Bar Row / Chest-Supported Row", sets: 4, reps: "8", weight: "130" },
-      { name: "Cable Hammer Curl / Bayesian Curl", sets: 4, reps: "10", weight: "43" },
-      { name: "Single-Arm Row (Kneeling Cable / Dumbbell)", sets: 4, reps: "10", weight: "43" },
-      { name: "Bayesian Curl", sets: 4, reps: "" },
-      { name: "Reverse Pec Deck", sets: 4, reps: "12", weight: "7" },
+      { name: "Reverse Pec Deck", sets: 3, reps: "12", weight: "7" },
+      { name: "Cable Hammer Curl", sets: 4, reps: "10", weight: "43" },
+      { name: "Bayesian Curl", sets: 3, reps: "10" },
+      { name: "Leg Extension", sets: 3, reps: "12", weight: "85", note: "light finisher" },
     ],
   },
 ];
@@ -232,12 +202,11 @@ export function buildPlanText(overrides: Record<string, Exercise[]>): string {
 }
 
 export function suggestedTemplateId(): string {
-  // Mon=1, Wed=3, Fri=5, Sun=0
+  // Mon=1, Wed=3, Fri=5; Sun counts as Monday
   const d = new Date().getDay();
-  if (d <= 1) return "pusha";
-  if (d <= 3) return "pulla";
-  if (d <= 5) return "pushb2";
-  return "pullb";
+  if (d <= 1) return "day1";
+  if (d <= 3) return "day2";
+  return "day3";
 }
 
 /**
